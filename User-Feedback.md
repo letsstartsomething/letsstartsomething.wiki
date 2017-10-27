@@ -20,3 +20,13 @@ Hmm, is this activity supposed to be connected to the plan I made, or is it just
 * Create a very clear app narrative, so that as a user I never second guess why I’m using your app.
 * Make the “More Details” experience the home page experience.
 * One more thing: Why aren’t plans in the planner? Seems like instead of all the goodies being nestled within the “more details” of a plan, the plan should be nestled within the planner just like the ideas, events, etc.</span>
+
+# User2
+
+As a user, have some kind of information either as a lead in to the sign in page or a description of the service.
+
+On the create a user screen, if you create a user, there isn't a clear notification - would be nice to either be logged in or to be pushed back to the log in screen. Also, the user warning is a little small.
+
+If using the app on computer, the make a plan button is down at the bottom of the screen (I know it's aimed at mobile)
+
+Have some stock backgrounds ready to go rather than url. URL didn't work for me
