@@ -10,6 +10,8 @@
 - Continue to work on the handoff:
 - Tell stories of how you overcame technical struggles.
 
+# To make functional this week:
+
 ### Activity Log
 - Jonathan
 
