@@ -113,3 +113,45 @@ members is Ref to userIds. `populate`
    "status": "invited"
 }
 ```
+## Expenses in Expenses Collection
+
+### Fields
+| param |   description   | data type | examples | required |
+|------------|-----------|------------|-----------|-----------|
+| ***_id*** |  Id representing this specific expense list | String | "354673bv46736bv" | true |
+| __userId__  |  The id of the user who initiated the expense   | String | "wv4w4674w65b4" | true |
+| __description__ |  description of the expense | String | "Dinner at Chez Plumeau" | true |
+| __transactions__ |  A list of transaction ids | Array | "blocked", "invited", "accepted" | true |
+
+### Example Expense entry
+```JSON
+{
+   "id": "436587h345864",
+   "userId": "56890o6578m578",
+   "description": "Dinner at Chez Plumeau",
+   "transactions": [ 56sdf78m578, 56sdf234578 ]
+}
+```
+
+## Transaction in Transaction Collection
+
+### Fields
+| param |   description   | data type | examples | required |
+|------------|-----------|------------|-----------|-----------|
+| ***_id*** |  Id representing this specific expense list | String | "354673bv46736bv" | true |
+| __from__  |  The id of the user who owes money  | ObjectId | "sadfsa31513" | true |
+| __to__ |  The id of the person owed money | ObjectId | "23516135dsfa" | true |
+| __expensesId__ |  The Id of the bill this transaction is a part of | ObjectId | "blocked", "invited", "accepted" | true |
+| __status__ | Whether or not the transaction has been settled | String | "open", "settled" | true |
+
+
+### Example transaction entry
+```JSON
+{
+   "id": "436587h345864",
+   "to": "56890o6578m578",
+   "from": "5sdfwe578m578",
+   "expensesId": "56sdf78m578",
+   "status": "open"
+}
+```
