@@ -1,3 +1,5 @@
+# User1
+
 ## Landing page:
 * What is this app? I’d want to know what I was signing up for before giving an app my info. If this were the finished and shipped product, you would have lost me as a user at this stage. Suggestion: Make it very clear from the first page what the app is and why I’d want to use it.
 
