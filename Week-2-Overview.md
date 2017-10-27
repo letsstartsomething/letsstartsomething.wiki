@@ -11,9 +11,6 @@
 - Continue to work on the handoff:
 - Tell stories of how you overcame technical struggles.
 
-### Google Contacts
-- pending
-
 ### Activity Log
 - Jonathan
 
@@ -28,11 +25,12 @@
 
 ### Email notifications
 - Jonathan
-Register
-login
 
 ### Twilio Text notifications
 - Kent
 
 ### Pay Sharing
 - Dominic
+
+### Google Contacts
+- pending
