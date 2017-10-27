@@ -17,8 +17,8 @@
 
 ### Pay Sharing
 - Dominic
-  - Inspiration
-    - [Splitwise](https://www.splitwise.com/)
+- Inspiration
+  - [Splitwise](https://www.splitwise.com/)
 
 ### Chat
 - Jared
