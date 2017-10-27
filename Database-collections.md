@@ -29,12 +29,12 @@ members is Ref to userIds. `populate`
 |------------|-----------|------------|-----------|-----------|
 | __label__ |  The name of the event given by the user | String | "Brian's Awesome BBQ" | true |
 | __description__ |  A description of the event, given by the user | String | "We will be serving..." | true |
-| __planId__  |  The planId to which this event belongs   | String | "e56bue765i457i56" | true |
+| __planId__  |  The planId to which this event belongs   | ObjectId | "e56bue765i457i56" | true |
 | __startTime__  |  The time the event begins, entered by user   | String | "2016-05-18T16:00:00Z" | true |
 | __endTime__  |  The time the event ends, entered by user   | String | "2016-05-18T16:00:00Z" | true |
 | __status__  |  The status of the event   | String | "idea" , "itinerary", "closed" | true |
-| __upVotes__  |  List of ids of users who upvoted   | Array | ["563gv456", "345f6", "fo3cf453bv54od"] | true |
-| __downVotes__  |  List of ids of users who downvoted   | Array | ["563gv456", "345f6", "fo3cf453bv54od"] | true |
+| __upVotes__  |  List of ids of users who upvoted   | Array of ObjectIds | ["563gv456", "345f6", "fo3cf453bv54od"] | true |
+| __downVotes__  |  List of ids of users who downvoted   | Array of ObjectIds | ["563gv456", "345f6", "fo3cf453bv54od"] | true |
 
 ### Example Event entry
 ```JSON
@@ -129,7 +129,7 @@ members is Ref to userIds. `populate`
    "id": "436587h345864",
    "userId": "56890o6578m578",
    "description": "Dinner at Chez Plumeau",
-   "transactions": [ 56sdf78m578, 56sdf234578 ]
+   "transactions": [ "56sdf78m578", "56sdf234578" ]
 }
 ```
 
