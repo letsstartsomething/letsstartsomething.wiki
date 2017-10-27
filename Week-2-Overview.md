@@ -13,6 +13,11 @@
 ### Activity Log
 - Jonathan
 
+### Pay Sharing
+- Dominic
+  - Inspiration
+    - [Splitwise](https://www.splitwise.com/)
+
 ### Chat
 - Jared
 
@@ -32,12 +37,7 @@
 - Libraries
     - [Twilio](https://www.twilio.com/)
 
-### Pay Sharing
-- Dominic
-  - Inspiration
-    - [Splitwise](https://www.splitwise.com/)
-
 ### Google Contacts
-- pending
+- pending / Jonathan
 - API
   - [Google contacts API](https://developers.google.com/google-apps/contacts/v3/)
