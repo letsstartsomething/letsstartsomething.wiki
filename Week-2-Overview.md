@@ -1,9 +1,8 @@
-# Away We Go
-## Thesis week 2
+## Week 2 Roadmap
 
 ### Feedback for presentation
 
-- Play and pause was distracting.
+- Play and pause was distracting when the icon appeared and disappeared off the screen. (Be aware of listener focus).
 - Side by side: Which side of the screen to look at? Make it clear what is where:
 - Make sure you are enthusiastic:
 - Use the enthusiastic person  to sell the product:
@@ -25,12 +24,20 @@
 
 ### Email notifications
 - Jonathan
+- Libraries
+  - [NodeMailer](https://nodemailer.com/about/)
 
 ### Twilio Text notifications
 - Kent
+- Libraries
+    - [Twilio](https://www.twilio.com/)
 
 ### Pay Sharing
 - Dominic
+  - Inspiration
+    - [Splitwise](https://www.splitwise.com/)
 
 ### Google Contacts
 - pending
+- API
+  - [Google contacts API](https://developers.google.com/google-apps/contacts/v3/)
