@@ -287,3 +287,35 @@ w/ token, returns ALL plans created by this user
 
 `/group/:groupid/adduser` PUT
 `/group/:groupid/removeuser` DELETE
+
+*** 
+
+## Expenses
+
+`/api/expenses/:planid` GET
+
+
+### Fields
+| param |   description   | data type | examples | required |
+|------------|-----------|------------|-----------|-----------|
+| ***_id*** |  Id representing this specific expense | ObjectId | "354673bv46736bv" | true |
+| __userId__  |  The id of the user who created the expense  | String | "wv4w4674w65b4" | true |
+| __transactions__ |  A list of transactionIds  | Array | ["w3er9gw4eg", "wer673twe", "w6h4t"] | true |
+
+### Example response
+```JSON
+[
+  {
+     "id": "436587h345864",
+     "title": "da best grup evr",
+     "userId": "56890o6578m578",
+     "members": ["w3er9gw4eg", "wer673twe", "w6h4t"]
+  },
+  {
+     "id": "436587h345864",
+     "title": "da best grup evr",
+     "userId": "56890o6578m578",
+     "members": ["w3er9gw4eg", "wer673twe", "w6h4t"]
+  }
+]
+```
