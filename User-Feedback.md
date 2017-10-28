@@ -32,3 +32,27 @@ On the create a user screen, if you create a user, there isn't a clear notificat
 If using the app on computer, the make a plan button is down at the bottom of the screen (I know it's aimed at mobile)
 
 Have some stock backgrounds ready to go rather than url. URL didn't work for me
+
+# User3
+
+*Note: I tried the app on my desktop:*
+
+*First impressions/Signing Up*
+- I expected the landing page to give an overview of the app's purpose, so it wasn't clear what I was signing up for.
+- Signing up was simple & straightforward. Small thing I noticed: When I filled out the "create an account" page and clicked "sign up" button at the bottom of the screen, I expected to receive some sort of confirmation that my sign up was successful. I clicked the "sign up" button a second time - that's when I realized the sign-up had worked because I saw the "Email already registered" message. I'd recommend adding in some sort of confirmation.
+
+*Make a Plan*
+- The first thing I saw after signing in was the "make a plan" button - I would have liked more info on this page (e.g., re: the app's purpose - what kind of plan should I be making? Planning a trip? Planning a birthday party?)
+- The "how about a background picture?" question confused me a bit, as I didn't know what the pic was being used for (the word "background" made me think it was going to become the literal background on the app, rather than a pic for my plan). I really like the option of adding a picture to each plan, but I'd suggest tweaking the wording a bit.
+
+*More Details*
+- After making my first plan, I clicked on "more details" & was intrigued with all the features available (e.g., expenses, planner). However, after exploring a bit, I forgot that all those features were _inside_ the plan I'd created, and I got a bit lost finding my way back to my main profile page (I clicked on my username at the top right, because I expected to see a "home" button or something similar).
+
+*Feed:*
+- I wasn't sure if the activity listed was from other users, or just my friends. Also, I wasn't sure if this was activity _only_ for the specific plan I was looking at, or if it was activity in general. After using the app more, I realize this activity must be from people I've added to the plan - I like that I can see at a glance any changes/updated that other have made to the plan.
+
+*Planner*
+- Itinerary: I was intrigued by the "itinerary" tab, but I couldn't figure out how to add events. However, I like the idea of being able to organize my full itinerary here.
+- Ideas: Seems like a brainstorming area? I created an idea & saw that (I think) other users can like/dislike ---> that seems useful, especially for organizing group trips.
+- Chat/Expenses: Buttons didn't work - but, I'm intrigued & like the idea of both.
+- People: Looks like this allows you to add people from your friend's list to a specific plan? Ah, nevermind, I just clicked and saw that it filters from my friends list & lets me add specific people to a plan :slightly_smiling_face:. --> easy to use. Also, I like being able to add people to specific plans, since not _all_ friends would be involved in _all_ plans
