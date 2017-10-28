@@ -12,8 +12,17 @@
 
 # To make functional this week:
 
-### Activity Log
+### Google login integration
 - Jonathan
+- Resources
+  - https://console.cloud.google.com/
+
+### Google Contacts integration
+- Jonathan
+- API
+  - [Google contacts API](https://developers.google.com/google-apps/contacts/v3/)
+  - https://console.cloud.google.com/
+
 
 ### Pay Sharing
 - Dominic
@@ -39,7 +48,7 @@
 - Libraries
     - [Twilio](https://www.twilio.com/)
 
-### Google Contacts
-- pending / Jonathan
-- API
-  - [Google contacts API](https://developers.google.com/google-apps/contacts/v3/)
+### Activity Log
+- Jonathan
+
+
