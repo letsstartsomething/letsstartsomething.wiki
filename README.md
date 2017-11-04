@@ -27,7 +27,7 @@ Makes it easier to spend time with friends.
 `npm start`
 
 ### License
-[MIT License](https://github.com/jmdobry/angular-cache/blob/master/LICENSE)
+MIT License
 
 Copyright (C) 2017 Start Something project authors
 
