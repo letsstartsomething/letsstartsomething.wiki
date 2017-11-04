@@ -1,0 +1,1 @@
+![](https://travis-ci.org/awaywego/awaywego.svg?branch=master)
