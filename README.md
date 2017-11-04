@@ -3,7 +3,7 @@
 
 #Start Something
 
-![Travis CI](https://travis-ci.org/awaywego/awaywego.svg?branch=master)(https://circleci.com/gh/jmdobry/angular-cache/tree/master)
+![Travis CI](https://travis-ci.org/awaywego/awaywego.svg?branch=master)
 
 Makes it easier to spend time with friends.
 
