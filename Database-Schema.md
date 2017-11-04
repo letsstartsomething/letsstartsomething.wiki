@@ -5,7 +5,7 @@
 |------------|-----------|------------|-----------|-----------|
 | ***_id*** |  Id representing this specific plan | String | "354673bv46736bv" | true |
 | __userId__ |  The userId of the user who created the plan | String | "vw45346b7b3467" | true |
-| __label__  |  A title/label given to the plan by the user  |  String  | "Weekend getaway" | true |
+| __title__  |  A title/label given to the plan by the user  |  String  | "Weekend getaway" | true |
 | __description__  |  A description of the plan by the user  |  String  | "We will have a chance to..." | false |
 
 ### Example Plan entry
@@ -27,7 +27,7 @@ members is Ref to userIds. `populate`
 ### Fields
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
-| __label__ |  The name of the event given by the user | String | "Brian's Awesome BBQ" | true |
+| __title__ |  The name of the event given by the user | String | "Brian's Awesome BBQ" | true |
 | __description__ |  A description of the event, given by the user | String | "We will be serving..." | true |
 | __planId__  |  The planId to which this event belongs   | ObjectId | "e56bue765i457i56" | true |
 | __startTime__  |  The time the event begins, entered by user   | String | "2016-05-18T16:00:00Z" | true |
@@ -41,7 +41,7 @@ members is Ref to userIds. `populate`
 {
    "id": "uehg5wu346ertuet",
    "planId": "hg5687h5834657h6",
-   "label": "John's best BBQ",
+   "title": "John's best BBQ",
    "startTime": "2016-05-18T16:00:00Z",
    "endTime": "2016-05-18T16:00:00Z",
    "description": "We will have a ton of fun at this park...",
@@ -57,11 +57,10 @@ members is Ref to userIds. `populate`
 | param |   description   | data type | examples | required |
 |------------|-----------|------------|-----------|-----------|
 | ***_id*** |  Id representing this specific user | String | "354673bv46736bv" | true |
-| __password__  |  The user's password as input by the user   | String | "wv4w4674w65b4" | true |
+| __password__  |  The user's password as input by the user   | String | "wv4w4674w65b4" | false |
 | __email__  |  The user's email as input by the user |  String  | "brianG@random.edu" | true |
-| __name__ |  The user's name as input by the user | String | "Brian Griffin" | false |
-| __phone__  |  The user's phone number as input by the user   | String | "555-235-1234" | false |
-| __address__  |  The user's address as input by the user |  String  | "31 Spooner Street" | false |
+| __name__ |  The user's name as input by the user or from Google profile info | String | "Brian Griffin" | true |
+| __googleId__  |  The user's Google Id as received from Google   | Number | 234523452346 | false |
 
 ### Example User entry
 ```JSON
@@ -69,10 +68,7 @@ members is Ref to userIds. `populate`
    "password": "writer123",
    "email": "brianG@random.edu",
    "name": "Brian Griffin",
-   "phone": "555-235-1234",
-   "address": "31 Spooner Street",
-   "friends": ["g34573bv47u", "3v547ub", "345b7"],
-   "group": ["34b75", "376b", "3b46753"],
+   "googleId": 34563456
 }
 ```
 
